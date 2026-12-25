@@ -1,0 +1,26 @@
+/* Shared look for every page: Misra Ji Decodes / MisraGDecodes. */
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(fonts/Poppins-Medium.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(fonts/Poppins-Bold.woff2) format("woff2")}
+:root{color-scheme:dark;--navy:#0a1f4e;--raise:#15306d;--panel:#071538;--yellow:#ffd23f;--ink:#1d1d1f;--soft:rgba(255,255,255,.8);--line:rgba(255,255,255,.28);--lh:1.15}
+:root:lang(hi){--lh:1.4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:#fff;font:500 17px/1.65 Poppins,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+.w{padding-inline:max(16px,calc((100vw - 1200px)/2))}
+section{padding-block:clamp(36px,6vw,72px)}
+h1,h2,h3{font-weight:700;line-height:var(--lh);text-wrap:balance;margin:0 0 14px}
+h1{font-size:clamp(32px,5vw,52px);color:var(--yellow)}h2{font-size:clamp(26px,3.6vw,38px)}h3{font-size:20px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--yellow)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}.brand img{width:44px;height:44px}.brand b{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border:2px solid var(--line);border-radius:14px;color:#fff;text-decoration:none;background:none;font:inherit;cursor:pointer}
+.btn.y{background:var(--yellow);border-color:var(--yellow);color:var(--ink);font-weight:700}
+.raise{background:var(--raise)}.yellow{background:var(--yellow);color:var(--ink)}
+.small{font-size:15px;color:var(--soft)}
+footer{background:var(--panel);padding-block:32px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.card{background:#fff;color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}.card{border:1px solid var(--line)}.card img{width:100%;height:auto;display:block}
+.card div{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}.card p{margin:0}.card .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.card .btn{border-color:var(--navy);color:var(--navy);font-weight:700}.card .btn.y{border-color:var(--yellow);color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
