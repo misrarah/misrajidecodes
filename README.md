@@ -6,7 +6,7 @@ Site: https://misrarah.github.io/misrajidecodes/
 
 | Page | Hindi | English |
 |---|---|---|
-| 5 lessons from 2026: protect your money and accounts | [safety/](https://misrarah.github.io/misrajidecodes/safety/) | [safety/en/](https://misrarah.github.io/misrajidecodes/safety/en/) |
+| 5 lessons from 2026: protect your money and accounts | [5safetylessons/](https://misrarah.github.io/misrajidecodes/5safetylessons/) | [5safetylessons/en/](https://misrarah.github.io/misrajidecodes/5safetylessons/en/) |
 | How UPI works, and who pays for it | [upi/](https://misrarah.github.io/misrajidecodes/upi/) | [upi/en/](https://misrarah.github.io/misrajidecodes/upi/en/) |
 
 ## Turn the site on (once)
@@ -25,8 +25,8 @@ Files to share, such as PDFs or images, can go in the topic's folder too. Everyt
 - **If the government announces an MDR date**, update the `mdr` section in both pages.
 
 ## Update the 5 lessons page
-- Text, figures and sources: `safety/index.html` and `safety/en/index.html`. Change both, and the "as of" date above the sources.
-- Locks, password demo, calculators and scam quiz: `safety/safety.js`. Both languages are in that one file.
+- Text, figures and sources: `5safetylessons/index.html` and `5safetylessons/en/index.html`. Change both, and the "as of" date above the sources.
+- Locks, password demo, calculators and scam quiz: `5safetylessons/safety.js`. Both languages are in that one file.
 - **If the ₹5 lakh deposit insurance limit changes**, update `5e5` in `safety.js` and the text in both pages.
 
 ## Credits

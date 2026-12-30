@@ -1,4 +1,4 @@
-// Interactive parts of safety/index.html (Hindi) and safety/en/index.html (English).
+// Interactive parts of 5safetylessons/index.html (Hindi) and 5safetylessons/en/index.html (English).
 // Text is written as T('Hindi','English'). Nothing on the page is sent anywhere.
 {
 const HI=document.documentElement.lang==='hi',T=(hi,en)=>HI?hi:en,$=i=>document.getElementById(i);
