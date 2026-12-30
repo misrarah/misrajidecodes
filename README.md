@@ -6,6 +6,7 @@ Site: https://misrarah.github.io/misrajidecodes/
 
 | Page | Hindi | English |
 |---|---|---|
+| Home | [/](https://misrarah.github.io/misrajidecodes/) | [en/](https://misrarah.github.io/misrajidecodes/en/) |
 | 5 lessons from 2026: protect your money and accounts | [5safetylessons/](https://misrarah.github.io/misrajidecodes/5safetylessons/) | [5safetylessons/en/](https://misrarah.github.io/misrajidecodes/5safetylessons/en/) |
 | How UPI works, and who pays for it | [upi/](https://misrarah.github.io/misrajidecodes/upi/) | [upi/en/](https://misrarah.github.io/misrajidecodes/upi/en/) |
 
@@ -15,7 +16,8 @@ On GitHub: Settings → Pages → Source: **Deploy from a branch** → `main`, f
 ## Add another page
 1. Make a folder with a short name, such as `aadhaar/`, with an `index.html` for Hindi and `en/index.html` for English.
 2. Link `assets/site.css` for the shared colours, fonts and buttons.
-3. In the main `index.html`, copy the `<article class="card">` block and change its text, image and links.
+3. In both home pages, `index.html` (Hindi) and `en/index.html` (English), copy the `<article class="card">` block and change its text, image and links.
+4. Copy the `<header>` from an existing page, so the logo, Home and language buttons match.
 
 Files to share, such as PDFs or images, can go in the topic's folder too. Everything in this repository is public.
 
